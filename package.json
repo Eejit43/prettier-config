@@ -1,6 +1,6 @@
 {
     "name": "@eejit/prettier-config",
-    "version": "3.7.0",
+    "version": "3.8.0",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/Eejit43/prettier-config.git"
